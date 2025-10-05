@@ -43,17 +43,6 @@ venv\Scripts\activate     # Windows
 pip install -r requirements.txt
 ```
 
-4. **Prepare your datasets**:
-
-* Place your `ucla_clubs.csv` inside a `datasets/` folder.
-* Ensure it contains the following columns:
-
-  * `OrganizationName`
-  * `OrganizationWebSite`
-  * `Category1Name`
-  * `Category2Name`
-  * `LLMDescription`
-
 ---
 
 ## Usage
@@ -98,17 +87,7 @@ streamlit run app.py
 
 ## Customization
 
-* **Change campus colors**: Modify the `campus_colors` dictionary.
-* **Adjust max recommendations**: Change `max_results` in the Streamlit slider or hardcoded variable.
-* **Increase output tokens**: Adjust `max_tokens` in the `generate_conversation` function for longer LLM responses.
-
----
-
-## Notes
-
-* Ensure your AWS credentials are configured via `aws configure` or environment variables.
-* The app works best with PDFs that have selectable text (not scanned images).
-* Use **low temperature** (0.2–0.3) for more consistent LLM outputs.
+* **Change campus**: Pick which campus you are searching for. 
 
 ---
 
