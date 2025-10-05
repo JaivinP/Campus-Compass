@@ -50,7 +50,7 @@ uploaded_file = st.file_uploader("Upload your resume (PDF only)", type=["pdf"])
 text = ""
 
 if uploaded_file is not None:
-    st.success(f"✅ Uploaded: {uploaded_file.name}")
+    st.success(f"Uploaded: {uploaded_file.name}")
     
     try:
         reader = PdfReader(uploaded_file)
@@ -213,7 +213,7 @@ if st.button("Get Recommendations"):
                 final_recs = expand_recommendations(recommendations, student_name="Student")
 
                 # Display
-                st.subheader("🎯 Recommended Clubs (Expanded & Personalized)")
+                st.subheader("Recommended Clubs (Expanded & Personalized)")
                 st.markdown(final_recs)
             except Exception as e:
                 st.error(f"Error generating recommendations: {e}")
